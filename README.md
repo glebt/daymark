@@ -2,6 +2,11 @@
 
 A portfolio project demonstrating the same CLI application implemented in multiple languages, showcasing different approaches to systems programming and polyglot development.
 
+## What is a Daymark?
+
+A **daymark** is a navigational aid used by mariners during daylight hours - the daytime counterpart of a lighthouse. While lighthouses guide ships at night with their beacons, daymarks are distinctive structures or markers on the coast that help sailors identify their position and navigate safely during the day. They're typically painted in contrasting colors or unique patterns to stand out against the landscape.
+
+
 ## Overview
 
 Daymark is a command-line tool that reads a JSON file containing calendar events and returns all events occurring on a specified date. Each implementation follows the same specification and passes an identical test suite.
